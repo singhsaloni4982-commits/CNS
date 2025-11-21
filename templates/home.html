@@ -1,0 +1,117 @@
+<html>
+    <head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Your location
+        </title>
+        <style>
+            u{
+                font-size: xx-large;
+               
+            }
+            select{
+                font-size:x-large;
+                
+            }
+            input{
+                background-color: rgb(33, 18, 240);
+                color: white;
+                font-size:x-large;
+                padding: 12px 20px;
+                border: 0px;
+                border-radius: 4px;
+                cursor: pointer;
+                width: max-content
+            }
+
+            input:hover {
+            background-color: rgb(32, 20, 100);
+            box-shadow: 0 12px 16px 0 rgba(58, 2, 95, 0.24), 0 17px 50px 0 rgba(33, 4, 100, 0.19);
+            }
+            input:hover:active {
+            background-color: #3e8e41;
+            transform: translateY(4px);
+            }
+		
+		
+            
+		
+		
+		footer {
+		position: fixed;
+		left: 0;
+		bottom: 0;
+		width: 100%;
+		padding: 3px;
+		background-color: gray;
+		color: white;
+		}
+        </style>
+    </head>
+
+    <body style="background-color:rgb(105, 223, 223);">
+        <center>
+            
+        <form method="post" action="{{ url_for('result') }}">
+		<br>
+		<br>
+		<br>
+		<br>
+            <u><b>Your Location</b></u><br><br>
+                <p>
+                    
+                    <select id="source" name = "source" required="required" placeholder="Select Source">
+                      <option value="#">SELECT ROUTE</option>
+                    <option value="Entry"> Entry Gate</option>
+                    
+					
+                </p>
+
+            </select><br><br><br><br>
+
+	
+
+            <u><b>Your Destination</b></u><br><br>
+    
+            <p>
+                
+                <select id="destination" name = "destination" required="required" placeholder="Select Destination">
+                  <option value="#">SELECT ROUTE</option>
+                  <option value="GITM"> GITM Block </option>
+                    <option value="GIHS"> GIHS Block </option>
+					<option value="GGI"> GGI Block </option>
+					<option value="Geol Aryurvedic Medical Collage"> Geol Aryurvedic Medical Collage </option>
+					<option value="Temple"> Temple </option>
+					<option value="Playground"> Playground </option>
+					<option value="Basketball Court"> Basketball Court </option>
+					<option value="Jaipuriya Campus"> Jaipuriya Campus </option>
+                    <option value="Boys Hostel"> Boys Hostel </option>
+				
+
+            </p>
+            </select>
+			
+		   <!-- Button -->
+           <section> 
+            <div>
+            <input type="submit" value="Predict">
+          </div>
+        </section>
+
+        </form>
+               
+        </center><br><br>
+
+       
+		
+		<footer>
+		<p><b>CONTACT:</b></p>
+		<p>EMAIL: info@gitmlucknow.in </p>
+		<p>OFFICE PHONE: +91-522-6545967</p>
+		<p>WEBSITE: www.gitmlucknow.in</p>
+		</footer>
+
+    </body>
+</html>
+
+                
